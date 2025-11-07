@@ -1,0 +1,327 @@
+<!-- Bagian Deklarasi-->
+<!DOCTYPE html>
+<html lang="id">
+
+<!-- Bagian Heading -->
+<head>
+    <!-- PENGATURAN DASAR DOKUMEN DAN VIEWPORT -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Riwayat pendidikan Megatama Setiaji - SD, SMP, SMK hingga Universitas">
+    <meta name="author" content="Megatama Setiaji">
+    
+    <title>Riwayat Pendidikan - Megatama Setiaji</title>
+
+    <!-- MEMUAT STYLESHEET BOOTSTRAP UNTUK TAMPILAN RESPONSIF -->
+    <link rel="stylesheet" href="css/bootstrap.css"> <!-- Menghubungkan file CSS eksternal -->
+    
+    <style>
+        /* VARIABEL GLOBAL UNTUK KONSISTENSI DESAIN */
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --success-color: #198754;
+            --border-radius: 15px;
+            --transition: all 0.3s ease-in-out;
+        }
+        
+        /* STYLING DASAR BODY DENGAN BACKGROUND GRADIENT */
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding-top: 20px;
+        }
+        
+        /* STYLING JUDUL UTAMA DENGAN GRADIENT TEXT */
+        .main-title {
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 2rem;
+        }
+        
+        /* KARTU UNTUK KONTEN UTAMA DENGAN ANIMASI */
+        .content-card {
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* EFEK HOVER PADA KARTU KONTEN */
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* STYLING UNTUK FOTO PROFIL */
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+        }
+        
+        /* EFEK HOVER PADA FOTO PROFIL */
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* STYLING UNTUK TABEL RIWAYAT PENDIDIKAN */
+        .education-table {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* HEADER TABEL DENGAN BACKGROUND GRADIENT DAN TEKS RATA TENGAH */
+        .education-table thead th {
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-weight: 600;
+            text-align: center; /* TEKS HEADER RATA TENGAH */
+            vertical-align: middle;
+        }
+        
+        /* BARIS TABEL DENGAN EFFECT HOVER DAN TEKS RATA TENGAH */
+        .education-table tbody tr {
+            transition: var(--transition);
+        }
+        
+        .education-table tbody tr:hover {
+            background-color: rgba(13, 110, 253, 0.05);
+            transform: scale(1.01);
+        }
+        
+        /* SEL TABEL DENGAN PADDING NYAMAN DAN TEKS RATA TENGAH */
+        .education-table td {
+            padding: 12px 15px;
+            vertical-align: middle;
+            text-align: center; /* TEKS DALAM SEL RATA TENGAH */
+        }
+        
+        /* TEKS DALAM TABEL AGAR RATA TENGAH SEMUA */
+        .education-table strong,
+        .education-table small {
+            text-align: center;
+            display: block;
+        }
+        
+        /* BADGE UNTUK STATUS "SEDANG BERJALAN" */
+        .status-badge {
+            background: linear-gradient(135deg, var(--success-color), #157347);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            text-align: center;
+        }
+        
+        /* TOMBOL KEMBALI KE BERANDA */
+        .btn-back {
+            border-radius: 20px;
+            padding: 10px 25px;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+        
+        /* STYLING FOOTER */
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #dee2e6;
+            color: var(--secondary-color);
+        }
+        
+        /* RESPONSIVE UNTUK PERANGKAT MOBILE */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .education-table {
+                font-size: 0.9rem;
+            }
+            
+            .education-table td, 
+            .education-table th {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+
+<!-- Bagian Body -->
+<body>
+    <!-- KONTAINER UTAMA UNTUK SELURUH KONTEN -->
+    <div class="container">
+        
+        <!-- JUDUL HALAMAN RIWAYAT PENDIDIKAN -->
+        <h1 class="text-center main-title display-4">
+            🎓 Riwayat Pendidikan
+        </h1>
+        
+        <!-- GARIS PEMISAH DEKORATIF -->
+        <hr class="mb-5">
+
+        <!-- BARIS UNTUK MENATA KONTEN -->
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-md-12">
+                
+                <!-- KARTU UTAMA UNTUK KONTEN RIWAYAT PENDIDIKAN -->
+                <div class="content-card">
+                    
+                    <!-- FOTO PROFIL DI TENGAH -->
+                    <div class="text-center mb-4">
+                        <img src="images/186930288.jpeg" alt="Foto Megatama Setiaji" class="profile-img">
+                    </div>
+                    
+                    <!-- DESKRIPSI SINGKAT -->
+                    <p class="text-center lead mb-5">
+                        Berikut adalah perjalanan pendidikan saya dari tingkat dasar hingga perguruan tinggi:
+                    </p>
+                    
+                    <!-- TABEL RIWAYAT PENDIDIKAN DENGAN TEKS RATA TENGAH -->
+                    <div class="table-responsive">
+                        <table class="table education-table">
+                            <thead>
+                                <tr>
+                                    <!-- KOLOM HEADER TABEL DENGAN TEKS RATA TENGAH -->
+                                    <th>Jenjang Pendidikan</th>
+                                    <th>Tahun Masuk</th>
+                                    <th>Tahun Lulus</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- DATA SD DENGAN TEKS RATA TENGAH -->
+                                <tr>
+                                    <td>
+                                        <strong>SDN Cimalaka 1</strong>
+                                        <br>
+                                        <small class="text-muted">Sekolah Dasar</small>
+                                    </td>
+                                    <td>2014</td>
+                                    <td>2019</td>
+                                    <td><span class="badge bg-secondary">Selesai</span></td>
+                                </tr>
+                                
+                                <!-- DATA SMP DENGAN TEKS RATA TENGAH -->
+                                <tr>
+                                    <td>
+                                        <strong>SMP Islam Al-Amin</strong>
+                                        <br>
+                                        <small class="text-muted">Sekolah Menengah Pertama</small>
+                                    </td>
+                                    <td>2019</td>
+                                    <td>2021</td>
+                                    <td><span class="badge bg-secondary">Selesai</span></td>
+                                </tr>
+                                
+                                <!-- DATA SMK DENGAN TEKS RATA TENGAH -->
+                                <tr>
+                                    <td>
+                                        <strong>SMK Islam Al-Amin</strong>
+                                        <br>
+                                        <small class="text-muted">Sekolah Menengah Kejuruan</small>
+                                    </td>
+                                    <td>2021</td>
+                                    <td>2024</td>
+                                    <td><span class="badge bg-secondary">Selesai</span></td>
+                                </tr>
+                                
+                                <!-- DATA UNIVERSITAS DENGAN TEKS RATA TENGAH -->
+                                <tr>
+                                    <td>
+                                        <strong>Universitas Pelita Bangsa</strong>
+                                        <br>
+                                        <small class="text-muted">Perguruan Tinggi</small>
+                                    </td>
+                                    <td>2024</td>
+                                    <td>-</td>
+                                    <td><span class="status-badge">Sedang Berjalan</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- CATATAN TAMBAHAN DI BAWAH TABEL -->
+                    <div class="alert alert-info mt-4 text-center" role="alert">
+                        <strong>Informasi:</strong> Perjalanan pendidikan masih berlanjut di Universitas Pelita Bangsa 
+                        dengan semangat belajar yang terus berkembang.
+                    </div>
+                </div>
+                
+                <!-- TOMBOL KEMBALI KE BERANDA -->
+                <div class="text-center mt-4">
+                    <a href="index.html" class="btn btn-outline-primary btn-back">
+                        ← Kembali ke Beranda
+                    </a>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- GARIS PEMISAH SEBELUM FOOTER -->
+        <hr class="my-5">
+        
+        <!-- FOOTER DENGAN INFORMASI HAK CIPTA -->
+        <footer class="text-center">
+            <p class="mb-0">&copy; 2025 Dibuat oleh <strong>Megatama Setiaji</strong></p>
+            <small class="text-muted">Teknik Informatika - Kelas TI.24.C5</small>
+        </footer>
+    </div>
+
+    <!-- MEMUAT LIBRARY JAVASCRIPT UNTUK INTERAKTIVITAS -->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    
+    <!-- SCRIPT UNTUK ANIMASI TAMBAHAN -->
+    <script>
+        // Animasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animasi fade in untuk konten
+            const contentCard = document.querySelector('.content-card');
+            contentCard.style.opacity = '0';
+            contentCard.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                contentCard.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                contentCard.style.opacity = '1';
+                contentCard.style.transform = 'translateY(0)';
+            }, 300);
+            
+            // Animasi untuk baris tabel
+            const tableRows = document.querySelectorAll('.education-table tbody tr');
+            tableRows.forEach((row, index) => {
+                row.style.opacity = '0';
+                row.style.transform = 'translateX(-20px)';
+                
+                setTimeout(() => {
+                    row.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    row.style.opacity = '1';
+                    row.style.transform = 'translateX(0)';
+                }, 500 + (index * 100));
+            });
+        });
+    </script>
+</body>
+</html>

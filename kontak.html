@@ -1,0 +1,238 @@
+<!-- Bagian Deklarasi-->
+<!DOCTYPE html>
+<html lang="id"> <!-- Diubah ke bahasa Indonesia -->
+
+<!-- Bagian Heading -->
+<head>
+    <!-- PENGATURAN DASAR DOKUMEN -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hubungi Megatama Setiaji - Formulir kontak profesional">
+    <meta name="author" content="Megatama Setiaji">
+    
+    <title>Hubungi Megatama Setiaji</title>
+
+    <!-- MEMUAT FRAMEWORK BOOTSTRAP -->
+    <link rel="stylesheet" href="css/bootstrap.css"> <!-- Menghubungkan file CSS eksternal -->
+    
+    <style>
+        /* VARIABEL GLOBAL UNTUK KONSISTENSI */
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --border-radius: 15px;
+            --transition: all 0.3s ease-in-out;
+        }
+        
+        /* STYLING DASAR BODY */
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        /* ANIMASI UNTUK KARTU */
+        .animated-card {
+            transition: var(--transition);
+            border-radius: var(--border-radius);
+        }
+        
+        /* EFEK HOVER PADA KARTU - MENGANGKAT DAN MENAMBAH BAYANGAN */
+        .animated-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* STYLING KHUSUS UNTUK JUDUL UTAMA */
+        .main-title {
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* STYLING UNTUK FORM LABEL */
+        .form-label {
+            font-weight: 600;
+            color: var(--secondary-color);
+            margin-bottom: 8px;
+        }
+        
+        /* STYLING UNTUK FORM INPUT */
+        .form-control {
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            padding: 12px 15px;
+            transition: var(--transition);
+        }
+        
+        /* EFEK FOCUS PADA FORM INPUT */
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+        }
+        
+        /* TOMBOL KIRIM PESAN YANG LEBIH MENARIK */
+        .btn-submit {
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            border: none;
+            border-radius: 25px;
+            padding: 12px 30px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        /* EFEK HOVER PADA TOMBOL KIRIM */
+        .btn-submit:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+        }
+        
+        /* TOMBOL KEMBALI KE BERANDA */
+        .btn-back {
+            border-radius: 20px;
+            padding: 8px 20px;
+            transition: var(--transition);
+        }
+        
+        /* RESPONSIVE UNTUK MOBILE */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .main-title {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* STYLING FOOTER */
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #dee2e6;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+
+<!-- Bagian Body -->
+<body>
+    <!-- KONTAINER UTAMA DENGAN PADDING VERTICAL -->
+    <div class="container py-5">
+        
+        <!-- JUDUL HALAMAN KONTAK -->
+        <h1 class="text-center main-title mb-4">
+            📧 Hubungi Saya
+        </h1>
+        <p class="text-center lead">Silakan isi formulir di bawah ini untuk menghubungi saya. Saya akan membalas pesan Anda secepatnya.</p>
+
+        <!-- FORM KONTAK DALAM KARTU -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+                
+                <div class="card animated-card shadow">
+                    <div class="card-body p-4">
+                        
+                        <!-- FORM KONTAK DENGAN VALIDASI -->
+                        <form action="#" method="post" class="needs-validation" novalidate>
+                            
+                            <!-- FIELD NAMA LENGKAP -->
+                            <div class="mb-4">
+                                <label for="name" class="form-label">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" class="form-control" 
+                                       placeholder="Masukkan nama lengkap Anda" required>
+                                <div class="invalid-feedback">
+                                    Harap masukkan nama lengkap Anda.
+                                </div>
+                            </div>
+                            
+                            <!-- FIELD ALAMAT EMAIL -->
+                            <div class="mb-4">
+                                <label for="email" class="form-label">Alamat Email</label>
+                                <input type="email" id="email" name="email" class="form-control" 
+                                       placeholder="contoh@email.com" required>
+                                <div class="invalid-feedback">
+                                    Harap masukkan alamat email yang valid.
+                                </div>
+                            </div>
+                            
+                            <!-- FIELD PESAN -->
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Pesan</label>
+                                <textarea id="message" name="message" rows="5" class="form-control" 
+                                          placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                                <div class="invalid-feedback">
+                                    Harap tuliskan pesan Anda.
+                                </div>
+                            </div>
+                            
+                            <!-- TOMBOL KIRIM PESAN -->
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-submit text-white btn-lg">
+                                    ✉️ Kirim Pesan
+                                </button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- TOMBOL KEMBALI KE BERANDA -->
+                <div class="text-center mt-4">
+                    <a href="index.html" class="btn btn-outline-secondary btn-back">
+                        ← Kembali ke Beranda
+                    </a>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- GARIS PEMISAH SEBELUM FOOTER -->
+        <hr class="my-5">
+        
+        <!-- FOOTER DENGAN INFORMASI HAK CIPTA -->
+        <footer class="text-center">
+            <p class="mb-0">&copy; 2025 Dibuat oleh <strong>Megatama Setiaji</strong></p>
+            <small class="text-muted">Teknik Informatika - Kelas TI.24.C5</small>
+        </footer>
+    </div>
+    
+    <!-- MEMUAT LIBRARY JAVASCRIPT -->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    
+    <!-- VALIDASI FORM DENGAN JAVASCRIPT -->
+    <script>
+        // Validasi form Bootstrap
+        document.addEventListener('DOMContentLoaded', function() {
+            const forms = document.querySelectorAll('.needs-validation');
+            
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    if (!form.checkValidity()) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    }
+                    
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        });
+        
+        // Animasi sederhana saat form diisi
+        document.querySelectorAll('.form-control').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            input.addEventListener('blur', function() {
+                if (this.value === '') {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!-- Bagian Deklarasi-->
+<!DOCTYPE html>
+<html lang="id">
+
+<!-- Bagian Heading -->
+<head>
+    <!-- PENGATURAN DASAR DOKUMEN UNTUK SEO DAN RESPONSIVITAS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biodata profesional Megatama Setiaji - Mahasiswa TI.24.C5">
+    <meta name="author" content="Megatama Setiaji">
+    
+    <title>Biodata Megatama Setiaji | Portfolio</title>
+
+    <!-- MEMUAT FRAMEWORK BOOTSTRAP UNTUK STYLING DAN LAYOUT -->
+    <link rel="stylesheet" href="css/bootstrap.css"> <!-- Menghubungkan file CSS eksternal -->
+    
+    <style>
+        /* VARIABEL GLOBAL UNTUK MEMPERTAHANKAN KONSISTENSI WARNA DAN ANIMASI */
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --success-color: #198754;
+            --warning-color: #ffc107;
+            --border-radius: 15px;
+            --transition: all 0.3s ease-in-out;
+        }
+        
+        /* STYLING DASAR UNTUK TUBUH DOKUMEN DENGAN BACKGROUND GRADIENT */
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        /* JUDUL UTAMA DENGAN EFEK GRADIENT PADA TEKS */
+        .main-title {
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 2rem !important;
+        }
+        
+        /* KELAS DASAR UNTUK KARTU DENGAN ANIMASI */
+        .animated-card {
+            transition: var(--transition);
+            border-radius: var(--border-radius);
+            border: none;
+            overflow: hidden;
+            height: 100%;
+        }
+        
+        /* EFEK SAAT KARTU DI-HOVER - MENGANGKAT DAN MENAMBAH BAYANGAN */
+        .animated-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* KARTU DENGAN BACKGROUND GRADIENT BIRU */
+        .card-primary {
+            background: linear-gradient(135deg, var(--primary-color), #0a58ca);
+            color: white;
+        }
+        
+        /* STYLING KHUSUS UNTUK TOMBOL DENGAN BENTUK PILL */
+        .btn-custom {
+            border-radius: 25px;
+            padding: 12px 24px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+        
+        /* TOMBOL WARNING DENGAN GRADIENT KUNING */
+        .btn-warning {
+            background: linear-gradient(135deg, var(--warning-color), #ffb300);
+            color: #000;
+        }
+        
+        /* EFEK ZOOM SAAT TOMBOL DI-HOVER */
+        .btn-warning:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+        }
+        
+        /* TOMBOL SUCCESS DENGAN GRADIENT HIJAU */
+        .btn-success {
+            background: linear-gradient(135deg, var(--success-color), #157347);
+            color: white;
+        }
+        
+        /* LATAR BELAKANG KHUSUS UNTUK TEKS YANG INGIN DISOROT */
+        .highlight-text {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        
+        /* PENYESUAIAN UNTUK TAMPILAN MOBILE DAN TABLET */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .main-title {
+                font-size: 1.8rem;
+            }
+            
+            .btn-custom {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+        
+        /* PERBAIKAN AKSESIBILITAS UNTUK FOCUS STATE */
+        .animated-card:focus-within {
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+        
+        /* STYLING UNTUK BAGIAN FOOTER */
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #dee2e6;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+
+<!-- Bagian Body -->
+<body>
+    <!-- LINK LONCAT UNTUK AKSESIBILITAS - MEMUDAHKAN NAVIGASI KEYBOARD -->
+    <a href="#main-content" class="visually-hidden-focusable">Lewati ke konten utama</a>
+    
+    <!-- KONTAINER UTAMA DENGAN PADDING VERTICAL -->
+    <div class="container py-5">
+        
+        <!-- JUDUL UTAMA WEBSITE -->
+        <h1 class="text-center main-title display-4" id="main-content">
+            🚀 Selamat Datang di Website Biodata Saya 🚀
+        </h1>
+
+        <!-- GRID SYSTEM UNTUK MENATA KONTEN -->
+        <div class="row g-4">
+
+            <!-- BAGIAN KIRI - KONTEN PROFIL DAN INFORMASI -->
+            <div class="col-lg-8 col-md-7 col-12">
+                <div class="card animated-card shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="card-title text-secondary mb-4">
+                            <i class="fas fa-user me-2"></i>Profil & Tujuan Proyek
+                        </h2>
+                        
+                        <!-- AVATAR DAN INFORMASI PROFIL SINGKAT -->
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                 style="width: 50px; height: 50px;">
+                                <span class="text-white fw-bold">MS</span>
+                            </div>
+                            <div>
+                                <h3 class="h5 mb-1">Megatama Setiaji</h3>
+                                <p class="text-muted mb-0">TI.24.C5</p>
+                            </div>
+                        </div>
+                        
+                        <!-- DESKRIPSI PROFIL DAN TUJUAN PROYEK -->
+                        <p class="card-text lead">
+                            Nama saya adalah <span class="highlight-text">Megatama Setiaji</span> dari kelas 
+                            <span class="text-primary fw-semibold">TI.24.C5</span>. 
+                            Tujuan utama proyek ini adalah sebagai praktik langsung dalam membuat Website dengan Bootstrap.
+                        </p>
+                        
+                        <!-- ALERT BOX UNTUK MENJELASKAN FUNGSI BOOTSTRAP -->
+                        <div class="alert alert-info mt-4 border-0" role="alert">
+                            <div class="d-flex">
+                                <div class="me-3">
+                                    <i class="fas fa-info-circle fa-lg"></i>
+                                </div>
+                                <div>
+                                    <strong>Fungsi Bootstrap dalam Website:</strong> 
+                                    <ul class="mb-0 mt-2">
+                                        <li>Menyediakan komponen siap pakai</li>
+                                        <li>Membuat website responsif</li>
+                                        <li>Mempermudah kustomisasi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BAGIAN KANAN - MENU NAVIGASI -->
+            <div class="col-lg-4 col-md-5 col-12">
+                <div class="card animated-card card-primary shadow">
+                    <div class="card-body p-4 text-center">
+                        <h2 class="card-title mb-3">
+                            <i class="fas fa-compass me-2"></i>Menu Navigasi
+                        </h2>
+                        <p class="mb-4">Jelajahi halaman website saya:</p>
+
+                        <!-- GRID TOMBOL NAVIGASI DENGAN AKSESIBILITAS -->
+                        <div class="d-grid gap-2" role="group" aria-label="Navigation menu">
+                            <a href="riwayat-pendidikan.html" class="btn btn-warning btn-custom">
+                                <i class="fas fa-graduation-cap me-2"></i>Riwayat Pendidikan
+                            </a>
+                            <a href="kontak.html" class="btn btn-success btn-custom">
+                                <i class="fas fa-envelope me-2"></i>Hubungi Saya
+                            </a>
+                        </div>
+                        
+                        <!-- CATATAN KAKI DALAM KARTU -->
+                        <div class="mt-4 pt-3 border-top">
+                            <small class="opacity-75">
+                                Website dibuat dengan menggunakan Bootstrap
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                
+        </div>
+
+        <!-- GARIS PEMISAH SEBELUM FOOTER -->
+        <hr class="my-5">
+        
+        <!-- FOOTER UTAMA DENGAN INFORMASI HAK CIPTA -->
+        <footer class="text-center">
+            <p class="mb-0">&copy; 2025 Dibuat oleh <strong>Megatama Setiaji</strong></p>
+            <small class="text-muted">Teknik Informatika - Kelas TI.24.C5</small>
+        </footer>
+
+    </div>
+    
+    <!-- MEMUAT LIBRARY JAVASCRIPT UNTUK INTERAKTIVITAS -->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    
+    <!-- FALLBACK UNTUK ICON JIKA FONT AWESOME TIDAK TERMUAT -->
+    <script>
+        // Mengganti icon Font Awesome dengan emoji jika tidak tersedia
+        document.addEventListener('DOMContentLoaded', function() {
+            const icons = document.querySelectorAll('.fas');
+            icons.forEach(icon => {
+                const iconName = icon.className.split(' ')[1];
+                if (iconName === 'fa-user') icon.textContent = '👤';
+                else if (iconName === 'fa-compass') icon.textContent = '🧭';
+                else if (iconName === 'fa-graduation-cap') icon.textContent = '🎓';
+                else if (iconName === 'fa-envelope') icon.textContent = '✉️';
+                else if (iconName === 'fa-info-circle') icon.textContent = 'ℹ️';
+            });
+        });
+    </script>
+</body>
+</html>
